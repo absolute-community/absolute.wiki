@@ -7,7 +7,7 @@
 Welcome to the Absolute wiki, our wiki is split into three areas: Install, Configuration and Upgrade Guides. Each have there own page on the wiki. We also have PDF versions available, these links are below under each section. 
 
 ## 1. Install Guides
-### 1.1 [Automated Installer Precomplied Binaries Cold Node Linux VPS (Recommended)](https://github.com/absolute-community/absolute/wiki/Automated-Installer---Precomplied-Binaries---Cold-Node-Linux-VPS)
+### 1.1 [Automated Installer Precomplied Binaries Cold Node Linux VPS (Recommended)](https://github.com/absolute-community/absolute/wiki/Automated-Installer-Precomplied-Binaries-Cold-Node-Linux-VPS)
 This automated script compiles the wallet from source and then installs the wallet on your VPS. Sentinel will be installed automatically with this script however crontab must be setup to run sentinel on a regular basis.   
 PDF Guide: [Automated Installer Precomplied
 Binaries Cold Node](https://info.absolutecoin.net/docs/Absolute%20-%20Automated%20Installer%20Precomplied%20Binaries%20Cold%20Node.pdf)
