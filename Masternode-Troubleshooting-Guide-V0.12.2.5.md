@@ -17,9 +17,9 @@ If the node reports  “not capable Masternode: Masternode not in masternode lis
 
 6. Return to root, run command: `cd`
 
-7. Read the node list Wiki page here: https://github.com/absolute-community/absolute/wiki/Node-List-for-V0.12.2.4a
+7. Read the node list Wiki page here: https://github.com/absolute-community/absolute/wiki/Node-List-for-V0.12.2.5
 
-8. Add V0.12.2.4a node list to all absolute.conf files. We recommend adding the node list to the absolute.conf file in .absolutecore on your Linux VPS.
+8. Add V0.12.2.5 node list to all absolute.conf files. We recommend adding the node list to the absolute.conf file in .absolutecore on your Linux VPS.
 
 This can be done using this command set from root or home directory:      
 
