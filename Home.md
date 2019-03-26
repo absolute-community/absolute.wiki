@@ -9,12 +9,10 @@ Welcome to the Absolute wiki, our wiki is split into three areas: Install, Confi
 ## 1. Install Guides
 ### 1.1 [Automated Installer Precomplied Binaries Cold Node Linux VPS (Recommended)](https://github.com/absolute-community/absolute/wiki/Automated-Installer-Precomplied-Binaries-Cold-Node-Linux-VPS)
 This automated script compiles the wallet from source and then installs the wallet on your VPS. Sentinel will be installed automatically with this script however crontab must be setup to run sentinel on a regular basis.   
-PDF Guide: [Automated Installer Precomplied
-Binaries Cold Node](https://info.absolutecoin.net/docs/Absolute%20-%20Automated%20Installer%20Precomplied%20Binaries%20Cold%20Node.pdf)
+
 
 ### 1.2 [Automated Compiler Cold Node Masternode Linux VPS](https://github.com/absolute-community/absolute/wiki/Automated-Compiler-Cold-Node-Masternode-Linux-VPS)
 This automated script compiles the wallet and Sentinel on Ubuntu setups under the root user. Use this setup only if you are using Ubuntu 17.04 or higher.
-PDF Guide: [Absolute - Automated Compiler Cold Node](https://info.absolutecoin.net/docs/Absolute%20-%20Automated%20Compiler%20Cold%20Node.pdf)
  
 ### 1.3 [Installing Sentinel (V1.2) on Linux](https://github.com/absolute-community/absolute/wiki/Installing-Sentinel-(V1.2)-on-Linux)
 Sentinel is mandatory if you are running a Masternode. If you are compiling yourself, then using this guide will allow for the correct installation of Sentinel after the wallet is configured and running.     
@@ -34,5 +32,5 @@ PDF Guide: [Absolute - Masternode Configuration on Windows](https://info.absolut
 ## 3. Upgrade Guides
 ### 3.1 [Masternode Update Guide For V12.2.4a](https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.5)
 
-If you are upgrading from V0.12.2.3 amd V0.12.2.4 this guide will show you how to correctly upgrade to version V0.12.2.5.     
-PDF Guide: [Absolute - Masternode Update Guide For V12.2.4a](https://info.absolutecoin.net/docs/Absolute%20-%20Masternode%20Update%20Guide%20For%20V0.12.2.4a.pdf)
+If you are upgrading from V12.2.3 amd V12.2.4 this guide will show you how to correctly upgrade to version V0.12.2.5.     
+
