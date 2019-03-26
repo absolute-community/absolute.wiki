@@ -1,6 +1,6 @@
 # /!\ If you are running a local wallet, backup it up first /!\
 
-### Pre-configuration to V0.12.2.4a.
+### Pre-configuration to V0.12.2.5.
 You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the a 2500 ABS transaction must be added for each Masternode.
 
 Before creating you MN, be sure to have the latest version of all the binaries.
@@ -24,17 +24,17 @@ Go to your home folder or install folder
 `cd $HOME` hit ENTER  
 
 Download the last release   
-`wget https://github.com/absolute-community/absolute/releases/download/v12.2.4/absolute_12.2.4_linux.tar.gz -O absolute_12.2.4_linux.tar.gz`  
+`wget https://github.com/absolute-community/absolute/releases/download/v12.2.5/absolutecore-0.12.2.5-x86_64-linux-gnu.tar.gz`  
 
 Decompress  
-`tar -zxvf absolute_12.2.4_linux.tar.gz`
+`tar -zxvf absolutecore-0.12.2.5-x86_64-linux-gnu.tar.gz`
 
 Stop MN   
 `absolute-cli stop`   
 
 Copy absolute-cli and absoluted to your Absolute folder  
-`sudo cp absolute_12.2.4_linux/absolute-cli Absolute/absolute-cli`  
-`sudo cp absolute_12.2.4_linux/absoluted Absolute/absoluted`  
+`sudo cp absolutecore-0.12.2.5/bin/absolute-cli Absolute/absolute-cli`  
+`sudo cp absolutecore-0.12.2.5/bin/absoluted Absolute/absoluted`  
 
 Remove old reference  
 `sudo rm -rf /usr/local/bin/absolute-cli`  
