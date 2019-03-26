@@ -5,7 +5,7 @@ Don't rollback if your have error. We will try to help directly.
 A Masternode runs on another computer (VPS) which acts as the cold node, while the coins are stored locally in your wallet (Hot Node). This is a more secure approach than just running a hot wallet, as the public IP address associated with the MasterNode is not the same as the wallet IP address. In addition, the shut down of the hot node wallet  does not affect the MasterNode.
 
 ### Prerequisites
-2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins on version 12.2.4a.  
+2500 ABS Collateral: The required collateral for the Absolute Master Node setup is 2500 coins on version v12.2.5.  
 No more no less.  
 A local wallet: Place where you will store the collateral of 2500 ABS.  
 Windows or linux wallets are accepted.  
