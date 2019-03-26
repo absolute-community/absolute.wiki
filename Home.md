@@ -32,5 +32,5 @@ PDF Guide: [Absolute - Masternode Configuration on Windows](https://info.absolut
 ## 3. Upgrade Guides
 ### 3.1 [Masternode Update Guide For V12.2.4a](https://github.com/absolute-community/absolute/wiki/Masternode-Update-Guide-For-V0.12.2.5)
 
-If you are upgrading from V12.2.3 amd V12.2.4 this guide will show you how to correctly upgrade to version V0.12.2.5.     
+If you are upgrading from V12.2.3 amd V12.2.4 this guide will show you how to correctly upgrade to version V12.2.5.     
 
