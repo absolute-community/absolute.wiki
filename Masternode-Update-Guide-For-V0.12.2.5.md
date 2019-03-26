@@ -1,9 +1,11 @@
 # /!\ If you are running a local wallet, backup it up first /!\
 
-### Pre-configuration to V0.12.2.5.
-You must edit your MN lines within the masternode.conf file. The Masternode private keys and transaction hashes from the a 2500 ABS transaction must be added for each Masternode.
+### Configuration to V0.12.2.5.
+Your MN lines within the masternode.conf file do not need to be changed from previous versions.
 
-Before creating you MN, be sure to have the latest version of all the binaries.
+When upgrading, be sure to have the latest version of all the binaries which are listed below. 
+
+`start alias` must be done after the upgrade procedure is complete on the cold node.
 
 ### Sentinel to v1.2
 Sentinel V1.2 will be mandatory since the spork was activated on the 25th of July 2018. Any Masternode that does not show as “Enabled” will not be rewarded. 
