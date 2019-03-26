@@ -60,8 +60,14 @@ This script is designed to run on 16.04 Ubuntu. Please check your version before
 Navigate to your desired installation folder.  
 Default is /home/user or /root/  
 
-Paste the command:  
+Choose from the following commands:   
+
+1. For Ubuntu 16.04   
 `wget http://bit.ly/abs-install-12-2-5-1604 -O install.sh && chmod +x install.sh`   
+Press ENTER
+
+2. For Ubuntu 18.04    
+`wget http://bit.ly/abs-install-12-2-5-1804 -O install.sh && chmod +x install.sh`  
 Press ENTER
   
 Paste the command:  
