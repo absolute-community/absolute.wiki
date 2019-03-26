@@ -53,9 +53,8 @@ Add additional dependencies
 Restart your MN  
 `absoluted -daemon`
 
-Restart cold node from Windows, Mac or Linux Hot Node Wallet. 
-'start alias'
-
+Restart cold node from Hot Node Wallet on Windows, Mac or Linux.     
+`start alias`
 
 ## Linux hot wallet 
 If you are using absolute-qt, just replace the files with the new one, restart your wallet / daemon.
