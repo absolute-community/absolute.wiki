@@ -33,10 +33,11 @@ Decompress
 
 Stop MN   
 `absolute-cli stop`   
+Wait 30 Seconds before continuing.. 
 
 Copy absolute-cli and absoluted to your Absolute folder  
-`sudo cp absolutecore-0.12.2.5/bin/absolute-cli Absolute/absolute-cli`  
 `sudo cp absolutecore-0.12.2.5/bin/absoluted Absolute/absoluted`  
+`sudo cp absolutecore-0.12.2.5/bin/absolute-cli Absolute/absolute-cli`  
 
 Remove old reference  
 `sudo rm -rf /usr/local/bin/absolute-cli`  
