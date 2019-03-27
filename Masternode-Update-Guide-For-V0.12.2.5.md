@@ -33,7 +33,8 @@ Decompress
 
 Stop MN   
 `absolute-cli stop`   
-Wait 30 Seconds before continuing.. 
+
+Wait 30 Seconds before continuing..   
 
 Copy absolute-cli and absoluted to your Absolute folder  
 `sudo cp absolutecore-0.12.2.5/bin/absoluted Absolute/absoluted`  
