@@ -4,7 +4,7 @@ This script is used to install multiple Masternode of Absolute coin (ABS) on a s
 ## What you need
 To install the node you need the following:
 
-a control wallet on your PC, MAC or Linux computer (v12.2.4 at the time of writing)
+a control wallet on your PC, MAC or Linux computer (v12.2.5 at the time of writing)
 2500 ABS coins for each node that will be used as collateral
 a VPS server running Ubuntu Linux 16.04 with multiple IP addresses
 
@@ -59,14 +59,22 @@ You need to be root, so, if you use a different user to login to your VPS then s
 
 `cd /root`   
 
-*Download the install script with this command:    
+*Choose to download the install script with this command:    
 
-`wget https://bit.ly/abs_multi_mn_install -O abs_multi_mn_install.sh && chmod +x abs_multi_mn_install.sh`    
+For Ubuntu 16.04    
+`wget http://bit.ly/abs-install-12-2-5-MMN-1604 -O install_multi_mn_ubuntu_1604.sh && chmod +x install_multi_mn_ubuntu_1604.sh`    
+
+For Ubuntu 18.04    
+`wget http://bit.ly/abs-install-12-2-5-MMN-1804 -O install_multi_mn_ubuntu_1804.sh && chmod +x install_multi_mn_ubuntu_1804.sh`  
 
 Start the install script with the next command. You need to provide the masternode private key(s) generated earlier.   
 
-`./abs_multi_mn_install.sh mn_private_key1 mn_private_key2 mn_private_key3...`    
+For Ubuntu 16.04    
+`./install_multi_mn_ubuntu_1604.sh mn_private_key1 mn_private_key2 mn_private_key3...`   
 
+For Ubuntu 18.04    
+`./install_multi_mn_ubuntu_1804.sh mn_private_key1 mn_private_key2 mn_private_key3...`  
+  
 Make sure that the script run without errors!   
 
 Some warnings may occur, for example if you run the script twice for some reason. At the end, the script will provide you with a few commands that you can use to start the nodes or just reboot the vps, the script auto start the daemon on system reboot.
