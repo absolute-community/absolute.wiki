@@ -6,7 +6,7 @@ To install the node you need the following:
 
 a control wallet on your PC, MAC or Linux computer (v12.2.5 at the time of writing)
 2500 ABS coins for each node that will be used as collateral
-a VPS server running Ubuntu Linux 16.04 with multiple IP addresses
+a VPS server running Ubuntu Linux 16.04 or 18.04 with multiple IP addresses
 
 ### How to do it
 
